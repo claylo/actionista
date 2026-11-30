@@ -1,6 +1,6 @@
 {
   "_metadata": {
-    "generated": "2026-11-29T06:11:21Z",
+    "generated": "2026-11-30T06:17:42Z",
     "generator": "actionista",
     "actionCount": 264,
     "note": "This index is updated daily by .github/workflows/update-index.yml"
@@ -5184,10 +5184,10 @@
     },
     "bencherdev/bencher": {
       "latest": "v0",
-      "latestFull": "v0.6.17",
+      "latestFull": "v0.6.18",
       "description": "🐰 Bencher - Continuous Benchmarking",
       "category": "testing",
-      "sha": "b2484bc6734c8e6da4fad141bd13527a11da3988",
+      "sha": "ee597380226aee1d6a6e09646842ccbe3921878a",
       "inputs": [
         "version"
       ]
@@ -8296,7 +8296,8 @@
         "github-token",
         "baseline-version",
         "baseline-rev",
-        "baseline-root"
+        "baseline-root",
+        "version"
       ],
       "migrations": {
         "v1→v2": {
@@ -9583,10 +9584,10 @@
     },
     "softprops/action-gh-release": {
       "latest": "v3",
-      "latestFull": "v3.0.4",
+      "latestFull": "v3.0.5",
       "description": "📦 :octocat: GitHub Action for creating GitHub Releases",
       "category": "release",
-      "sha": "8a0cd651e5b2365bd640854a3fa5dfc70e4875f3",
+      "sha": "88b783939ccdbabad21b9a37510aed7fad5f2e60",
       "deprecated": [
         "v1"
       ],
