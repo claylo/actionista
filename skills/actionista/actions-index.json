@@ -1,6 +1,6 @@
 {
   "_metadata": {
-    "generated": "2026-12-01T06:16:36Z",
+    "generated": "2026-12-02T06:15:56Z",
     "generator": "actionista",
     "actionCount": 264,
     "note": "This index is updated daily by .github/workflows/update-index.yml"
@@ -516,10 +516,10 @@
     },
     "JetBrains/qodana-action": {
       "latest": "v2026",
-      "latestFull": "v2026.1.4",
+      "latestFull": "v2026.3.2",
       "description": "⚙️ Scan your Go, Java, Kotlin, PHP, Python, JavaScript, TypeScript, .NET projects at GitHub with Qod",
       "category": "linting",
-      "sha": "c9c173a6953ca827bd12e51e18fdd54c515d3c53",
+      "sha": "ebc36052f1e11cb3d0c02c2de950d70d538d9e30",
       "deprecated": [
         "v1",
         "v2",
@@ -3793,10 +3793,10 @@
     },
     "actions/setup-node": {
       "latest": "v7",
-      "latestFull": "v7.1.0",
+      "latestFull": "v7.2.0",
       "description": "Set up your GitHub Actions workflow with a specific version of node.js",
       "category": "setup-languages",
-      "sha": "949feb2413d6458794dcd2491c4babbbce0c15c1",
+      "sha": "8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce",
       "deprecated": [
         "v1",
         "v2",
@@ -3818,7 +3818,17 @@
         "cache-dependency-path",
         "mirror",
         "mirror-token"
-      ]
+      ],
+      "migrations": {
+        "v6→v7": {
+          "inputChanges": {
+            "added": [
+              "allow-alpha"
+            ],
+            "removed": []
+          }
+        }
+      }
     },
     "actions/setup-python": {
       "latest": "v7",
@@ -4310,10 +4320,10 @@
     },
     "anthropics/claude-code-action": {
       "latest": "v1",
-      "latestFull": "v1.0.291",
+      "latestFull": "v1.0.292",
       "description": "",
       "category": "ai-assistants",
-      "sha": "b316733c35db57a22f891345e735bf74e2ed4ac8",
+      "sha": "9f8ede8e419ef9c96137a6e6da7e943d25a08412",
       "inputs": [
         "trigger_phrase",
         "assignee_trigger",
@@ -4531,10 +4541,10 @@
     },
     "astral-sh/setup-uv": {
       "latest": "v10",
-      "latestFull": "v10.4.0",
+      "latestFull": "v10.4.1",
       "description": "Set up your GitHub Actions workflow with a specific version of https://docs.astral.sh/uv/",
       "category": "setup-languages",
-      "sha": "1db35dd8eee11c5894872e0b383ae6c406cf738d",
+      "sha": "2a39bcff78b189a5800d31cfcf0205c7a3e8381e",
       "deprecated": [
         "v1",
         "v2",
@@ -5511,10 +5521,10 @@
     },
     "check-spelling/check-spelling": {
       "latest": "v0",
-      "latestFull": "v0.0.26",
+      "latestFull": "v0.0.27",
       "description": "Spelling checker action to check spelling in repositories / pull requests / commits",
       "category": "linting",
-      "sha": "cfb6f7e75bbfc89c71eaa30366d0c166f1bd9c8c",
+      "sha": "4d84e1a95afe6d8ca863d45630146e7163be392d",
       "inputs": [
         "GITHUB_TOKEN",
         "bucket",
@@ -5585,7 +5595,8 @@
         "check-images",
         "submodules",
         "ignore-next-line",
-        "load-config-from"
+        "load-config-from",
+        "run-id"
       ]
     },
     "cirolini/genai-code-review": {
@@ -8400,10 +8411,10 @@
     },
     "overtrue/phplint": {
       "latest": "v9",
-      "latestFull": "9.8.3",
+      "latestFull": "9.8.4",
       "description": ":bug:  A tool that can speed up linting of php files by running several lint processes at once.",
       "category": "linting",
-      "sha": "47af9f81a55d48ca1123c589b5f12c9b2d4766d6",
+      "sha": "8fcb7234d6c9aa0281f02abfa87ee25b070ad24f",
       "deprecated": [
         "v1",
         "v2",
@@ -8525,10 +8536,10 @@
     },
     "peakoss/anti-slop": {
       "latest": "v0",
-      "latestFull": "v0.3.0",
+      "latestFull": "v0.4.0",
       "description": "A GitHub action that detects and automatically closes low-quality and AI slop PRs.",
       "category": "ai-assistants",
-      "sha": "57858eead489d08b255fab2af45a506c2ca6eab2",
+      "sha": "5de8894f2b5a196bd261fd7a4cdd275218c0284e",
       "inputs": [
         "github-token",
         "max-failures",
@@ -8564,7 +8575,6 @@
         "detect-spam-usernames",
         "min-account-age",
         "max-daily-forks",
-        "require-public-profile",
         "min-profile-completeness",
         "min-repo-merged-prs",
         "min-repo-merge-ratio",
@@ -9913,10 +9923,10 @@
     },
     "taiki-e/install-action": {
       "latest": "v2",
-      "latestFull": "v2.90.11",
+      "latestFull": "v2.90.12",
       "description": "GitHub Action for installing development tools (mainly from GitHub Releases).",
       "category": "build-tools",
-      "sha": "073e1fd0bc889c9aee68dbaaa927cde1b5653a83",
+      "sha": "43dc658ea8a4fa76c68a84c0acd17c34169b6e2a",
       "inputs": [
         "tool",
         "checksum",
