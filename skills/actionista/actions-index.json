@@ -1,6 +1,6 @@
 {
   "_metadata": {
-    "generated": "2026-12-02T06:15:56Z",
+    "generated": "2026-12-03T06:15:57Z",
     "generator": "actionista",
     "actionCount": 264,
     "note": "This index is updated daily by .github/workflows/update-index.yml"
@@ -4320,10 +4320,10 @@
     },
     "anthropics/claude-code-action": {
       "latest": "v1",
-      "latestFull": "v1.0.292",
+      "latestFull": "v1.0.293",
       "description": "",
       "category": "ai-assistants",
-      "sha": "9f8ede8e419ef9c96137a6e6da7e943d25a08412",
+      "sha": "79726e053e92242dd7646f03bbe761ca2a2a6aa6",
       "inputs": [
         "trigger_phrase",
         "assignee_trigger",
@@ -4623,10 +4623,10 @@
     },
     "awalsh128/cache-apt-pkgs-action": {
       "latest": "v2",
-      "latestFull": "v2.0.0",
+      "latestFull": "v2.0.1",
       "description": "Cache APT packages in GitHub Actions",
       "category": "package-managers",
-      "sha": "009d70260b0f2e115cfa77447f8bd04c8e797064",
+      "sha": "54581a8d1a80cd2e5c3a14980b06d1d12531a9a0",
       "inputs": [
         "packages",
         "version",
@@ -7318,10 +7318,10 @@
     },
     "graalvm/setup-graalvm": {
       "latest": "v1",
-      "latestFull": "v1.6.10",
+      "latestFull": "v1.6.11",
       "description": "Set up your GitHub Actions workflow with a specific GraalVM distribution.",
       "category": "setup-languages",
-      "sha": "60e76998d25690099182b796e99b8804da582d90",
+      "sha": "aa9f8f0403ea5923f3136e7d965d41f98c28ac37",
       "inputs": [
         "java-version",
         "java-package",
@@ -8290,10 +8290,10 @@
     },
     "obi1kenobi/cargo-semver-checks-action": {
       "latest": "v2",
-      "latestFull": "v2.9",
+      "latestFull": "v2.10",
       "description": "A GitHub Action for running cargo-semver-checks",
       "category": "security",
-      "sha": "6b69fcf40e9b5fb17adeb57e4b6ecd020649a239",
+      "sha": "ca1782ea2c032f531b2c3fc696c447fa4962536d",
       "inputs": [
         "package",
         "exclude",
@@ -8330,7 +8330,8 @@
               "github-token",
               "baseline-version",
               "baseline-rev",
-              "baseline-root"
+              "baseline-root",
+              "version"
             ],
             "removed": [
               "crate-name",
@@ -9728,10 +9729,10 @@
     },
     "step-security/harden-runner": {
       "latest": "v2",
-      "latestFull": "v2.23.0",
+      "latestFull": "v2.24.0",
       "description": "Harden-Runner is a CI/CD security agent that works like an EDR for GitHub Actions runners. It monito",
       "category": "security",
-      "sha": "aebdcf6156ab6691adf63218240e476564a1ed4c",
+      "sha": "a0aec960f8e7f7f2a0335a089fb53d28a4bedeab",
       "inputs": [
         "allowed-endpoints",
         "denied-endpoints",
