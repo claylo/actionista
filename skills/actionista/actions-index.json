@@ -1,6 +1,6 @@
 {
   "_metadata": {
-    "generated": "2026-12-03T06:15:57Z",
+    "generated": "2026-12-04T06:12:18Z",
     "generator": "actionista",
     "actionCount": 264,
     "note": "This index is updated daily by .github/workflows/update-index.yml"
@@ -4320,10 +4320,10 @@
     },
     "anthropics/claude-code-action": {
       "latest": "v1",
-      "latestFull": "v1.0.293",
+      "latestFull": "v1.0.294",
       "description": "",
       "category": "ai-assistants",
-      "sha": "79726e053e92242dd7646f03bbe761ca2a2a6aa6",
+      "sha": "8691f69327002595490e21392d8cf8d0308763df",
       "inputs": [
         "trigger_phrase",
         "assignee_trigger",
@@ -4541,10 +4541,10 @@
     },
     "astral-sh/setup-uv": {
       "latest": "v10",
-      "latestFull": "v10.4.1",
+      "latestFull": "v10.4.2",
       "description": "Set up your GitHub Actions workflow with a specific version of https://docs.astral.sh/uv/",
       "category": "setup-languages",
-      "sha": "2a39bcff78b189a5800d31cfcf0205c7a3e8381e",
+      "sha": "36300bab3f61b84e19f32b6bd26b7897f3c7e951",
       "deprecated": [
         "v1",
         "v2",
@@ -5408,11 +5408,11 @@
       ]
     },
     "cachix/cachix-action": {
-      "latest": "v17",
-      "latestFull": "v17",
+      "latest": "v18",
+      "latestFull": "v18.0.0",
       "description": "Build software only once and put it in a global cache",
       "category": "package-managers",
-      "sha": "38b082610b782e7e93e209c35fd730d399dee866",
+      "sha": "982fc1dcbd6f7b2fc2fffb14df5755bd482f4a1d",
       "deprecated": [
         "v1",
         "v2",
@@ -5428,11 +5428,13 @@
         "v12",
         "v13",
         "v14",
-        "v15"
+        "v15",
+        "v16"
       ],
       "inputs": [
         "name",
         "extraPullNames",
+        "host",
         "authToken",
         "signingKey",
         "skipPush",
@@ -5444,7 +5446,18 @@
         "cachixVersion",
         "cachixBin",
         "installCommand"
-      ]
+      ],
+      "migrations": {
+        "v17→v18": {
+          "inputChanges": {
+            "added": [
+              "host",
+              "cachixVersion"
+            ],
+            "removed": []
+          }
+        }
+      }
     },
     "callmekatootie/carbonate": {
       "latest": "v1",
@@ -9136,10 +9149,10 @@
     },
     "release-plz/action": {
       "latest": "v0",
-      "latestFull": "v0.5.148",
+      "latestFull": "v0.5.149",
       "description": "GitHub action for https://github.com/release-plz/release-plz",
       "category": "release",
-      "sha": "66b324fd6c72d05d2a08568492ecdd62bfb8a62b",
+      "sha": "9e6a522cd311cdbedafbbb111a9aa82d2f97f90b",
       "inputs": [
         "command",
         "registry",
@@ -9286,10 +9299,10 @@
     },
     "reviewdog/action-shellcheck": {
       "latest": "v1",
-      "latestFull": "v1.35.1",
+      "latestFull": "v1.36.0",
       "description": "Run shellcheck with reviewdog",
       "category": "linting",
-      "sha": "950c9d71535c8c49e5c029c33a438ade63b9009c",
+      "sha": "39385a63cdff3dd57980aa2de7b02d88b9c5a2c8",
       "inputs": [
         "github_token",
         "level",
@@ -9314,10 +9327,10 @@
     },
     "ruby/setup-ruby": {
       "latest": "v1",
-      "latestFull": "v1.346.0",
+      "latestFull": "v1.347.0",
       "description": "An action to download a prebuilt Ruby and add it to the PATH in 5 seconds",
       "category": "setup-languages",
-      "sha": "13841a643d859a0b8166ebb0211afbf488121be4",
+      "sha": "dded702b094698505298fa97dd589e6cd7f0db38",
       "inputs": [
         "ruby-version",
         "rubygems",
@@ -9924,10 +9937,10 @@
     },
     "taiki-e/install-action": {
       "latest": "v2",
-      "latestFull": "v2.90.12",
+      "latestFull": "v2.90.13",
       "description": "GitHub Action for installing development tools (mainly from GitHub Releases).",
       "category": "build-tools",
-      "sha": "43dc658ea8a4fa76c68a84c0acd17c34169b6e2a",
+      "sha": "b581dad4aab2de49d9f6c9a8dfadeeef765c8960",
       "inputs": [
         "tool",
         "checksum",
@@ -10393,10 +10406,10 @@
     },
     "w9jds/firebase-action": {
       "latest": "v15",
-      "latestFull": "v15.37.0",
+      "latestFull": "v15.38.1",
       "description": "GitHub Action for interacting with Firebase",
       "category": "cloud-gcp",
-      "sha": "e01972352bce28ca4658ce13d6abefd26053a4e2",
+      "sha": "5d30251879026556aabf6fdf67a0d3fa5eebb440",
       "deprecated": [
         "v1",
         "v2",
