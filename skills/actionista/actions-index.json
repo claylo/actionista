@@ -1,6 +1,6 @@
 {
   "_metadata": {
-    "generated": "2026-12-06T06:10:58Z",
+    "generated": "2026-12-07T06:16:58Z",
     "generator": "actionista",
     "actionCount": 264,
     "note": "This index is updated daily by .github/workflows/update-index.yml"
@@ -9938,10 +9938,10 @@
     },
     "taiki-e/install-action": {
       "latest": "v2",
-      "latestFull": "v2.90.15",
+      "latestFull": "v2.90.16",
       "description": "GitHub Action for installing development tools (mainly from GitHub Releases).",
       "category": "build-tools",
-      "sha": "b4a0145386adfac90a0e85917a881f5755a52721",
+      "sha": "ba5e746c23a7afe3397118297613968c6e2d46e6",
       "inputs": [
         "tool",
         "checksum",
