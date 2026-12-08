@@ -1,6 +1,6 @@
 {
   "_metadata": {
-    "generated": "2026-12-07T06:16:58Z",
+    "generated": "2026-12-08T06:12:15Z",
     "generator": "actionista",
     "actionCount": 264,
     "note": "This index is updated daily by .github/workflows/update-index.yml"
@@ -4623,10 +4623,10 @@
     },
     "awalsh128/cache-apt-pkgs-action": {
       "latest": "v2",
-      "latestFull": "v2.0.3",
+      "latestFull": "v2.0.4",
       "description": "Cache APT packages in GitHub Actions",
       "category": "package-managers",
-      "sha": "e229f87d784465340debff6031d8a0debd72b2ee",
+      "sha": "9b0ebd2696a96af6cadc7d8863f1facc97353a82",
       "inputs": [
         "packages",
         "version",
@@ -4766,10 +4766,10 @@
     },
     "aws-actions/aws-cloudformation-github-deploy": {
       "latest": "v2",
-      "latestFull": "v2.2.0",
+      "latestFull": "v2.3.0",
       "description": "Deploys AWS CloudFormation Stacks",
       "category": "cloud-aws",
-      "sha": "81e3b03d2266bcb76c4bcc37a7d71d9cb67838bb",
+      "sha": "a823148f037b17e29963401f91e0fe7291324c87",
       "inputs": [
         "mode",
         "name",
@@ -5235,10 +5235,10 @@
     },
     "biomejs/setup-biome": {
       "latest": "v2",
-      "latestFull": "v2.7.1",
+      "latestFull": "v2.8.0",
       "description": "Setup the Biome CLI in GitHub Actions",
       "category": "linting",
-      "sha": "4c91541eaada48f67d7dbd7833600ce162b68f51",
+      "sha": "77af1e9ce0cc32955e83b0c3e30c28ae3b81cab7",
       "inputs": [
         "token",
         "version",
@@ -5249,7 +5249,8 @@
         "v1→v2": {
           "inputChanges": {
             "added": [
-              "working-dir"
+              "working-dir",
+              "verify-digest"
             ],
             "removed": []
           }
