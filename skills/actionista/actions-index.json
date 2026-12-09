@@ -1,6 +1,6 @@
 {
   "_metadata": {
-    "generated": "2026-12-08T06:12:15Z",
+    "generated": "2026-12-09T06:14:05Z",
     "generator": "actionista",
     "actionCount": 264,
     "note": "This index is updated daily by .github/workflows/update-index.yml"
@@ -6104,10 +6104,10 @@
     },
     "cypress-io/github-action": {
       "latest": "v7",
-      "latestFull": "v7.4.10",
+      "latestFull": "v7.4.11",
       "description": "GitHub Action for running Cypress end-to-end & component tests",
       "category": "testing",
-      "sha": "0ed14f5d30c4ad6e5e8ffb6f57dbb69150137a3f",
+      "sha": "0e7f4b3b230a150d0d6fc4ab044a593e2c497601",
       "deprecated": [
         "v1",
         "v2",
@@ -7268,10 +7268,10 @@
     },
     "googleapis/release-please-action": {
       "latest": "v5",
-      "latestFull": "v5.0.0",
+      "latestFull": "v5.0.1",
       "description": "automated releases based on conventional commits",
       "category": "release",
-      "sha": "45996ed1f6d02564a971a2fa1b5860e934307cf7",
+      "sha": "21a2b05a5faf3c5fea4996318c611f7d506ce848",
       "deprecated": [
         "v1",
         "v2",
@@ -9028,6 +9028,7 @@
         "package-dir",
         "output-dir",
         "config-file",
+        "constraints-file",
         "only",
         "extras",
         "python-path"
@@ -9329,10 +9330,10 @@
     },
     "ruby/setup-ruby": {
       "latest": "v1",
-      "latestFull": "v1.348.0",
+      "latestFull": "v1.349.0",
       "description": "An action to download a prebuilt Ruby and add it to the PATH in 5 seconds",
       "category": "setup-languages",
-      "sha": "7eaac3fe3108dfb746bef3a3c1a21344d57923c7",
+      "sha": "d04e0ade5751d863a3a446549819cebffb0a6973",
       "inputs": [
         "ruby-version",
         "rubygems",
@@ -9678,10 +9679,10 @@
     },
     "stefanzweifel/git-auto-commit-action": {
       "latest": "v7",
-      "latestFull": "v7.2.1",
+      "latestFull": "v7.3.0",
       "description": "Automatically commit and push changed files back to GitHub with this GitHub Action for the 80% use c",
       "category": "git-operations",
-      "sha": "d0b01107b5db882071f96de5dd4b54961ea93f4c",
+      "sha": "4dc6a2eaa28d93d9006234eba20f1ae71db6dced",
       "deprecated": [
         "v1",
         "v2",
@@ -9719,6 +9720,7 @@
         "before_push_hook",
         "after_push_hook",
         "disable_pull_request_target_trigger_warning",
+        "allow_new_gitlinks",
         "internal_git_binary"
       ],
       "migrations": {
@@ -9735,7 +9737,8 @@
               "after_tag_hook",
               "before_push_hook",
               "after_push_hook",
-              "disable_pull_request_target_trigger_warning"
+              "disable_pull_request_target_trigger_warning",
+              "allow_new_gitlinks"
             ],
             "removed": []
           }
@@ -9939,10 +9942,10 @@
     },
     "taiki-e/install-action": {
       "latest": "v2",
-      "latestFull": "v2.90.16",
+      "latestFull": "v2.90.17",
       "description": "GitHub Action for installing development tools (mainly from GitHub Releases).",
       "category": "build-tools",
-      "sha": "ba5e746c23a7afe3397118297613968c6e2d46e6",
+      "sha": "9f78f439ff4ba5688fff80825994fe9316579347",
       "inputs": [
         "tool",
         "checksum",
