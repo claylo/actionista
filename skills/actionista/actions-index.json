@@ -1,6 +1,6 @@
 {
   "_metadata": {
-    "generated": "2026-12-09T06:14:05Z",
+    "generated": "2026-12-10T06:14:35Z",
     "generator": "actionista",
     "actionCount": 264,
     "note": "This index is updated daily by .github/workflows/update-index.yml"
@@ -6632,7 +6632,7 @@
       "latestFull": "v1",
       "description": "Concise GitHub Action for installing a Rust toolchain",
       "category": "setup-languages",
-      "sha": "683b588c487a69d01f6c6ddf40f036ff682cc2c8",
+      "sha": "d915a31d3cb64096b97269d1c7dd6373c82e7d31",
       "inputs": [
         "toolchain",
         "targets",
@@ -6941,10 +6941,10 @@
     },
     "github/codeql-action/analyze": {
       "latest": "v4",
-      "latestFull": "v4.39.5",
+      "latestFull": "v4.39.6",
       "description": "Actions for running CodeQL analysis",
       "category": "security",
-      "sha": "915412ff23e8b7659517e607487dbeae018f2934",
+      "sha": "819595899d1cfe1cc8699600736abce75d59edb3",
       "deprecated": [
         "v1",
         "v2"
@@ -6952,10 +6952,10 @@
     },
     "github/codeql-action/autobuild": {
       "latest": "v4",
-      "latestFull": "v4.39.5",
+      "latestFull": "v4.39.6",
       "description": "Actions for running CodeQL analysis",
       "category": "security",
-      "sha": "915412ff23e8b7659517e607487dbeae018f2934",
+      "sha": "819595899d1cfe1cc8699600736abce75d59edb3",
       "deprecated": [
         "v1",
         "v2"
@@ -6963,10 +6963,10 @@
     },
     "github/codeql-action/init": {
       "latest": "v4",
-      "latestFull": "v4.39.5",
+      "latestFull": "v4.39.6",
       "description": "Actions for running CodeQL analysis",
       "category": "security",
-      "sha": "915412ff23e8b7659517e607487dbeae018f2934",
+      "sha": "819595899d1cfe1cc8699600736abce75d59edb3",
       "deprecated": [
         "v1",
         "v2"
@@ -7268,10 +7268,10 @@
     },
     "googleapis/release-please-action": {
       "latest": "v5",
-      "latestFull": "v5.0.1",
+      "latestFull": "v5.0.2",
       "description": "automated releases based on conventional commits",
       "category": "release",
-      "sha": "21a2b05a5faf3c5fea4996318c611f7d506ce848",
+      "sha": "668c1de704f17c706ec89857d41bc761a4835d9a",
       "deprecated": [
         "v1",
         "v2",
@@ -7430,10 +7430,10 @@
     },
     "haskell-actions/setup": {
       "latest": "v2",
-      "latestFull": "v2.12.1",
+      "latestFull": "v2.13.0",
       "description": "Setting up GHC, cabal, stack on for Haskell-related CIs",
       "category": "setup-languages",
-      "sha": "0f8e8c99d88aeb3fbfd523f1ef2c6f762d10d64d",
+      "sha": "32491538473d282b03c60123adbd44def9677079",
       "inputs": [
         "ghc-version",
         "cabal-version",
@@ -9015,10 +9015,10 @@
     },
     "pypa/cibuildwheel": {
       "latest": "v4",
-      "latestFull": "v4.3.5",
+      "latestFull": "v4.4.0",
       "description": "🎡 Build Python wheels for all the platforms with minimal configuration. ",
       "category": "build-tools",
-      "sha": "f9b966cfadf4109556cadc5bb39ddb72d0ce664e",
+      "sha": "c00fd09edf27d24e38c7ca523f71e198115bee93",
       "deprecated": [
         "v1",
         "v2"
@@ -9679,10 +9679,10 @@
     },
     "stefanzweifel/git-auto-commit-action": {
       "latest": "v7",
-      "latestFull": "v7.3.0",
+      "latestFull": "v7.3.1",
       "description": "Automatically commit and push changed files back to GitHub with this GitHub Action for the 80% use c",
       "category": "git-operations",
-      "sha": "4dc6a2eaa28d93d9006234eba20f1ae71db6dced",
+      "sha": "ba8f12b1ba51822476f48735ae8e6308bd9f8be6",
       "deprecated": [
         "v1",
         "v2",
@@ -9942,10 +9942,10 @@
     },
     "taiki-e/install-action": {
       "latest": "v2",
-      "latestFull": "v2.90.17",
+      "latestFull": "v2.90.18",
       "description": "GitHub Action for installing development tools (mainly from GitHub Releases).",
       "category": "build-tools",
-      "sha": "9f78f439ff4ba5688fff80825994fe9316579347",
+      "sha": "ddbdb3c12fbe943b2930a6348dda5ca57d70454f",
       "inputs": [
         "tool",
         "checksum",
