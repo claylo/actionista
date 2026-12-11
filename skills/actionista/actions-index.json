@@ -1,6 +1,6 @@
 {
   "_metadata": {
-    "generated": "2026-12-10T06:14:35Z",
+    "generated": "2026-12-11T06:14:12Z",
     "generator": "actionista",
     "actionCount": 264,
     "note": "This index is updated daily by .github/workflows/update-index.yml"
@@ -4880,10 +4880,10 @@
     },
     "aws-actions/aws-secretsmanager-get-secrets": {
       "latest": "v4",
-      "latestFull": "v4.0.0",
+      "latestFull": "v4.0.1",
       "description": "",
       "category": "cloud-aws",
-      "sha": "e952bd7125c27e5be0060e50955b90a7e5addd99",
+      "sha": "bead814eeb03652a37ff9666716466c9148f14c5",
       "deprecated": [
         "v1",
         "v2"
@@ -9942,10 +9942,10 @@
     },
     "taiki-e/install-action": {
       "latest": "v2",
-      "latestFull": "v2.90.18",
+      "latestFull": "v2.90.19",
       "description": "GitHub Action for installing development tools (mainly from GitHub Releases).",
       "category": "build-tools",
-      "sha": "ddbdb3c12fbe943b2930a6348dda5ca57d70454f",
+      "sha": "b1bff72f9b577aab3eca17ec2d85fb5926c2c457",
       "inputs": [
         "tool",
         "checksum",
@@ -10271,11 +10271,11 @@
       }
     },
     "treosh/lighthouse-ci-action": {
-      "latest": "v12",
-      "latestFull": "v12",
+      "latest": "v13",
+      "latestFull": "v13",
       "description": "Audit URLs using Lighthouse and test performance with Lighthouse CI.",
       "category": "testing",
-      "sha": "3e7e23fb74242897f95c0ba9cabad3d0227b9b18",
+      "sha": "f7e634c1119b73c70851271c2182a2be93d762a1",
       "deprecated": [
         "v1",
         "v2",
@@ -10286,7 +10286,8 @@
         "v7",
         "v8",
         "v9",
-        "v10"
+        "v10",
+        "v11"
       ],
       "inputs": [
         "urls",
@@ -10411,10 +10412,10 @@
     },
     "w9jds/firebase-action": {
       "latest": "v15",
-      "latestFull": "v15.38.1",
+      "latestFull": "v15.39.0",
       "description": "GitHub Action for interacting with Firebase",
       "category": "cloud-gcp",
-      "sha": "5d30251879026556aabf6fdf67a0d3fa5eebb440",
+      "sha": "13470c253db8ececabfa3f5529a04ca3a8886373",
       "deprecated": [
         "v1",
         "v2",
