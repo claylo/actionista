@@ -1,6 +1,6 @@
 {
   "_metadata": {
-    "generated": "2026-12-11T06:14:12Z",
+    "generated": "2026-12-12T06:12:41Z",
     "generator": "actionista",
     "actionCount": 264,
     "note": "This index is updated daily by .github/workflows/update-index.yml"
@@ -516,10 +516,10 @@
     },
     "JetBrains/qodana-action": {
       "latest": "v2026",
-      "latestFull": "v2026.3.2",
+      "latestFull": "v2026.2.6",
       "description": "⚙️ Scan your Go, Java, Kotlin, PHP, Python, JavaScript, TypeScript, .NET projects at GitHub with Qod",
       "category": "linting",
-      "sha": "ebc36052f1e11cb3d0c02c2de950d70d538d9e30",
+      "sha": "f4fcc4ca1bda691943926a1a4415b294adb0cb7f",
       "deprecated": [
         "v1",
         "v2",
@@ -4320,10 +4320,10 @@
     },
     "anthropics/claude-code-action": {
       "latest": "v1",
-      "latestFull": "v1.0.296",
+      "latestFull": "v1.0.298",
       "description": "",
       "category": "ai-assistants",
-      "sha": "d305b0f28abc435c6c13fb5a49abec683fbfc74f",
+      "sha": "bbf0250c9672175517039bce8e01e0ec1dfc7b23",
       "inputs": [
         "trigger_phrase",
         "assignee_trigger",
@@ -4648,10 +4648,10 @@
     },
     "aws-actions/amazon-ecr-login": {
       "latest": "v2",
-      "latestFull": "v2.2.0",
+      "latestFull": "v2.2.1",
       "description": "Logs into Amazon ECR with the local Docker client.",
       "category": "cloud-aws",
-      "sha": "7290e214a610b32bc0eef81748948b6d466a8783",
+      "sha": "4e2d8e39d7a39068ab482ed3757ebcfbe06f5e47",
       "inputs": [
         "http-proxy",
         "mask-password",
@@ -4774,6 +4774,8 @@
         "mode",
         "name",
         "template",
+        "stack-policy",
+        "use-previous-template",
         "capabilities",
         "parameter-overrides",
         "no-execute-changeset",
@@ -4791,7 +4793,8 @@
         "execute-change-set-id",
         "s3-bucket",
         "s3-prefix",
-        "deployment-mode"
+        "deployment-mode",
+        "deployment-config"
       ],
       "migrations": {
         "v1→v2": {
@@ -5482,7 +5485,8 @@
       "category": "build-tools",
       "sha": "4d49f1d1ac88532b821c23d8f99c7ead3753d536",
       "inputs": [
-        "version"
+        "version",
+        "verify-attestation"
       ]
     },
     "changesets/action": {
@@ -6016,10 +6020,10 @@
     },
     "cpp-linter/cpp-linter-action": {
       "latest": "v2",
-      "latestFull": "v2.24.2",
+      "latestFull": "v2.24.3",
       "description": "Lint C/C++ pull requests with clang-format and clang-tidy, and post the results as annotations, comm",
       "category": "linting",
-      "sha": "f00129419240baeb5d34e89d087f5f013514b309",
+      "sha": "c32c6e4d985df825782c47932a09537e8b3dce34",
       "inputs": [
         "style",
         "extensions",
@@ -7356,10 +7360,10 @@
     },
     "gradle/actions/setup-gradle": {
       "latest": "v6",
-      "latestFull": "v6.4.1",
+      "latestFull": "v6.5.0",
       "description": "A collection of GitHub Actions to accelerate your Gradle Builds on GitHub",
       "category": "build-tools",
-      "sha": "8da46b539cd8fe6ab27ca75128919a18d757604c",
+      "sha": "e8fca55a592a1b6a1217db26eec54c8faaf5aceb",
       "deprecated": [
         "v1",
         "v2",
@@ -9942,10 +9946,10 @@
     },
     "taiki-e/install-action": {
       "latest": "v2",
-      "latestFull": "v2.90.19",
+      "latestFull": "v2.91.0",
       "description": "GitHub Action for installing development tools (mainly from GitHub Releases).",
       "category": "build-tools",
-      "sha": "b1bff72f9b577aab3eca17ec2d85fb5926c2c457",
+      "sha": "6b1983e84476c97f6b18dcdbcd440e2c7b9cb579",
       "inputs": [
         "tool",
         "checksum",
