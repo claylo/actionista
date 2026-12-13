@@ -1,6 +1,6 @@
 {
   "_metadata": {
-    "generated": "2026-12-12T06:12:41Z",
+    "generated": "2026-12-13T06:13:07Z",
     "generator": "actionista",
     "actionCount": 264,
     "note": "This index is updated daily by .github/workflows/update-index.yml"
@@ -5480,10 +5480,10 @@
     },
     "cargo-bins/cargo-binstall": {
       "latest": "v1",
-      "latestFull": "v1.29.0",
+      "latestFull": "v1.30.0",
       "description": "Binary installation for rust projects",
       "category": "build-tools",
-      "sha": "4d49f1d1ac88532b821c23d8f99c7ead3753d536",
+      "sha": "61bf47cba4e290bf1ba43faad383b29f44f7e5c6",
       "inputs": [
         "version",
         "verify-attestation"
@@ -7506,10 +7506,10 @@
     },
     "hendrikmuhs/ccache-action": {
       "latest": "v1",
-      "latestFull": "v1.2.27",
+      "latestFull": "v1.2.28",
       "description": "github action to speedup building using ccache",
       "category": "build-tools",
-      "sha": "c8eb9d11a6190c4bad1cf7dbe822b648672895ae",
+      "sha": "d13549f86cd58e3d99fb3f66158fef93990948af",
       "inputs": [
         "key",
         "restore-keys",
@@ -7792,16 +7792,17 @@
       "inputs": [
         "cmakeVersion",
         "ninjaVersion",
+        "allowUnverifiedNightly",
         "useCloudCache",
         "useLocalCache"
       ]
     },
     "lukka/run-cmake": {
       "latest": "v10",
-      "latestFull": "v10.9",
+      "latestFull": "v10.10",
       "description": "GitHub Action to build C++ applications with CMake  (CMakePresets.json), Ninja and vcpkg on GitHub.",
       "category": "build-tools",
-      "sha": "5d55ea7949e25f69f0ecb516d8d572297e03a956",
+      "sha": "76658db15ceac8e3f1de7c7f700a7d824914048a",
       "deprecated": [
         "v1",
         "v2",
@@ -7835,10 +7836,10 @@
     },
     "lukka/run-vcpkg": {
       "latest": "v11",
-      "latestFull": "v11.6",
+      "latestFull": "v11.7",
       "description": "The GitHub Action to setup vcpkg for your C++ based projects. Stores built ports using Binary Cachin",
       "category": "build-tools",
-      "sha": "b1a0dd252f06b9e25b3c022a9a03bd7a427fb6a2",
+      "sha": "c44e6faf1a63061f4191a7cca2814d3873963165",
       "deprecated": [
         "v1",
         "v2",
@@ -8018,10 +8019,10 @@
     },
     "mikefarah/yq": {
       "latest": "v4",
-      "latestFull": "v4.54.3",
+      "latestFull": "v4.55.1",
       "description": "yq is a portable command-line YAML, JSON, XML, CSV, TOML, HCL  and properties processor",
       "category": "utilities",
-      "sha": "f2944b823f84906a127dbd29e4c2a3e60c4e550e",
+      "sha": "c445872bc57a912fb752f753abb620fd249f8f09",
       "deprecated": [
         "v1",
         "v2"
@@ -9403,10 +9404,10 @@
     },
     "sarisia/actions-status-discord": {
       "latest": "v1",
-      "latestFull": "v1.16.1",
-      "description": "Post GitHub Actions status to Discord as an beautiful embed",
+      "latestFull": "v1.17.0",
+      "description": "Post GitHub Actions status to Discord as an beautiful embed, now with Slack support✨",
       "category": "notifications",
-      "sha": "74e2ad0c4e57ca8b9ba6aee75d5a7841497bbb87",
+      "sha": "485f8b89deae0f74947707ce06b866d96b11cbe9",
       "inputs": [
         "webhook",
         "status",
@@ -9617,10 +9618,10 @@
     },
     "softprops/action-gh-release": {
       "latest": "v3",
-      "latestFull": "v3.0.5",
+      "latestFull": "v3.0.6",
       "description": "📦 :octocat: GitHub Action for creating GitHub Releases",
       "category": "release",
-      "sha": "88b783939ccdbabad21b9a37510aed7fad5f2e60",
+      "sha": "76df9a0d4636bcedaa4271df5a97749b18adabf5",
       "deprecated": [
         "v1"
       ],
@@ -9946,10 +9947,10 @@
     },
     "taiki-e/install-action": {
       "latest": "v2",
-      "latestFull": "v2.91.0",
+      "latestFull": "v2.91.1",
       "description": "GitHub Action for installing development tools (mainly from GitHub Releases).",
       "category": "build-tools",
-      "sha": "6b1983e84476c97f6b18dcdbcd440e2c7b9cb579",
+      "sha": "062d82859d20a0f57c83c675991076a8024f2d02",
       "inputs": [
         "tool",
         "checksum",
