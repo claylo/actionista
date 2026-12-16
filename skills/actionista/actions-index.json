@@ -1,6 +1,6 @@
 {
   "_metadata": {
-    "generated": "2026-12-15T06:14:01Z",
+    "generated": "2026-12-16T06:10:25Z",
     "generator": "actionista",
     "actionCount": 264,
     "note": "This index is updated daily by .github/workflows/update-index.yml"
@@ -420,10 +420,10 @@
     },
     "FirebaseExtended/action-hosting-deploy": {
       "latest": "v0",
-      "latestFull": "v0.11.0",
+      "latestFull": "v0.12.0",
       "description": "Automatically deploy shareable previews for your Firebase Hosting sites",
       "category": "cloud-gcp",
-      "sha": "500ac625ca2dd40cbd15f7659af953801858032a",
+      "sha": "29553fc0f0df023a63adbadd02d89f8e4011932a",
       "inputs": [
         "repoToken",
         "firebaseServiceAccount",
@@ -3204,10 +3204,10 @@
     },
     "actions-rust-lang/setup-rust-toolchain": {
       "latest": "v2",
-      "latestFull": "v2.0.1",
+      "latestFull": "v2.0.2",
       "description": "Setup a specific Rust toolchain with extra features like problem matchers",
       "category": "setup-languages",
-      "sha": "a188e68d0fd2bd36ad51dccb2b07ba6e75105f30",
+      "sha": "3f76200202540b8520e0c156f4476e06c333d410",
       "inputs": [
         "toolchain",
         "target",
@@ -4917,10 +4917,10 @@
     },
     "aws-actions/configure-aws-credentials": {
       "latest": "v6",
-      "latestFull": "v6.3.2",
+      "latestFull": "v6.3.3",
       "description": "Configure AWS credential environment variables for use in other GitHub Actions.",
       "category": "cloud-aws",
-      "sha": "dc15517bef6b1d2dbba9c6871a971c61ecfbc08e",
+      "sha": "789683517d297d8e6dae7a179e3ab5483a61a739",
       "deprecated": [
         "v1",
         "v2",
@@ -4960,7 +4960,8 @@
         "action-timeout-s",
         "custom-tags",
         "sts-endpoint",
-        "translate-env-variables"
+        "translate-env-variables",
+        "aws-client-timeout-ms"
       ],
       "migrations": {
         "v5→v6": {
@@ -4971,7 +4972,8 @@
               "transitive-tag-keys",
               "custom-tags",
               "sts-endpoint",
-              "translate-env-variables"
+              "translate-env-variables",
+              "aws-client-timeout-ms"
             ],
             "removed": []
           }
@@ -5202,10 +5204,10 @@
     },
     "bencherdev/bencher": {
       "latest": "v0",
-      "latestFull": "v0.6.19",
+      "latestFull": "v0.6.20",
       "description": "🐰 Bencher - Continuous Benchmarking",
       "category": "testing",
-      "sha": "c1af422ce465c0caec8070ec00e1966ba24c0ef1",
+      "sha": "84810886803c29ed27b62832b4846f1f3a09fcdd",
       "inputs": [
         "version"
       ]
@@ -5495,10 +5497,10 @@
     },
     "changesets/action": {
       "latest": "v2",
-      "latestFull": "v2.1.2",
+      "latestFull": "v2.2.0",
       "description": "",
       "category": "release",
-      "sha": "ae32849d5ba541f9ae29e40e22a623bc13562f51",
+      "sha": "8e7ff653316c02f4d48119ea3c54515d9625d65a",
       "inputs": [
         "github-token",
         "publish-script",
@@ -9951,10 +9953,10 @@
     },
     "taiki-e/install-action": {
       "latest": "v2",
-      "latestFull": "v2.91.1",
+      "latestFull": "v2.91.2",
       "description": "GitHub Action for installing development tools (mainly from GitHub Releases).",
       "category": "build-tools",
-      "sha": "062d82859d20a0f57c83c675991076a8024f2d02",
+      "sha": "796b71f44efba433c90f3fb578eeb2fc2e0c364c",
       "inputs": [
         "tool",
         "checksum",
@@ -10421,10 +10423,10 @@
     },
     "w9jds/firebase-action": {
       "latest": "v15",
-      "latestFull": "v15.39.0",
+      "latestFull": "v15.40.0",
       "description": "GitHub Action for interacting with Firebase",
       "category": "cloud-gcp",
-      "sha": "13470c253db8ececabfa3f5529a04ca3a8886373",
+      "sha": "e4858a50087e63ea18ef9926e75b70bc1a1cf479",
       "deprecated": [
         "v1",
         "v2",
