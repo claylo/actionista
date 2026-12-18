@@ -1,6 +1,6 @@
 {
   "_metadata": {
-    "generated": "2026-12-17T06:11:08Z",
+    "generated": "2026-12-18T06:10:40Z",
     "generator": "actionista",
     "actionCount": 264,
     "note": "This index is updated daily by .github/workflows/update-index.yml"
@@ -517,10 +517,10 @@
     },
     "JetBrains/qodana-action": {
       "latest": "v2026",
-      "latestFull": "v2026.2.6",
+      "latestFull": "v2026.2.7",
       "description": "⚙️ Scan your Go, Java, Kotlin, PHP, Python, JavaScript, TypeScript, .NET projects at GitHub with Qod",
       "category": "linting",
-      "sha": "f4fcc4ca1bda691943926a1a4415b294adb0cb7f",
+      "sha": "3f177b5256f93f0d147bb2d0c886399d0cf25145",
       "deprecated": [
         "v1",
         "v2",
@@ -3977,10 +3977,10 @@
     },
     "actions/upload-pages-artifact": {
       "latest": "v5",
-      "latestFull": "v5.0.0",
+      "latestFull": "v5.0.1",
       "description": "A composite action for packaging and uploading an artifact that can be deployed to GitHub Pages.",
       "category": "documentation",
-      "sha": "fc324d3547104276b827a68afc52ff2a11cc49c9",
+      "sha": "184611a949513b20f61dfa428290541c8711cfdf",
       "deprecated": [
         "v1",
         "v2",
@@ -4843,10 +4843,10 @@
     },
     "aws-actions/aws-lambda-deploy": {
       "latest": "v1",
-      "latestFull": "v1.1.2",
+      "latestFull": "v1.2.0",
       "description": "Deploys a Lambda function.",
       "category": "cloud-aws",
-      "sha": "d496277188b89f0be02d7a2216fc912c0427702a",
+      "sha": "7e433b7373c0aa43cf2ca1bd32b3f670e60c5759",
       "inputs": [
         "function-name",
         "package-type",
@@ -5200,10 +5200,10 @@
     },
     "bencherdev/bencher": {
       "latest": "v0",
-      "latestFull": "v0.6.20",
+      "latestFull": "v0.6.21",
       "description": "🐰 Bencher - Continuous Benchmarking",
       "category": "testing",
-      "sha": "84810886803c29ed27b62832b4846f1f3a09fcdd",
+      "sha": "c6b42f11edb51a77f1df038b1b5a9f0108a03d2b",
       "inputs": [
         "version"
       ]
@@ -10042,10 +10042,10 @@
     },
     "tauri-apps/tauri-action": {
       "latest": "v",
-      "latestFull": "action-v1.0.0",
+      "latestFull": "action-v1.0.1",
       "description": "Build your Web application as a Tauri binary for macOS, Linux and Windows",
       "category": "release",
-      "sha": "1deb371b0cd8bd54025b384f1cd735e725c4060f",
+      "sha": "2bdb93444bec41549fade7826d20ae1631b599eb",
       "inputs": [
         "releaseId",
         "tagName",
@@ -10297,10 +10297,10 @@
     },
     "trufflesecurity/trufflehog": {
       "latest": "v3",
-      "latestFull": "v3.100.1",
+      "latestFull": "v3.100.2",
       "description": "Find, verify, and analyze leaked credentials",
       "category": "security",
-      "sha": "4ef51f69ca6347aaa76a5e64a87eac9c0c909f71",
+      "sha": "1b6c76a75e7c73c7b84fab503cc15fe4d3b1a821",
       "deprecated": [
         "v1"
       ],
@@ -10403,10 +10403,10 @@
     },
     "w9jds/firebase-action": {
       "latest": "v16",
-      "latestFull": "v16.0.0",
+      "latestFull": "v16.0.1",
       "description": "GitHub Action for interacting with Firebase",
       "category": "cloud-gcp",
-      "sha": "a0c53f38475b6886c69f4903e4a522893138f332",
+      "sha": "1e119a521bc08f3473e7c7b882df84924449f283",
       "deprecated": [
         "v1",
         "v2",
