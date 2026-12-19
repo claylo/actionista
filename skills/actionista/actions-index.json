@@ -1,6 +1,6 @@
 {
   "_metadata": {
-    "generated": "2026-12-18T06:10:40Z",
+    "generated": "2026-12-19T06:09:56Z",
     "generator": "actionista",
     "actionCount": 264,
     "note": "This index is updated daily by .github/workflows/update-index.yml"
@@ -517,10 +517,10 @@
     },
     "JetBrains/qodana-action": {
       "latest": "v2026",
-      "latestFull": "v2026.2.7",
+      "latestFull": "v2026.3.4",
       "description": "⚙️ Scan your Go, Java, Kotlin, PHP, Python, JavaScript, TypeScript, .NET projects at GitHub with Qod",
       "category": "linting",
-      "sha": "3f177b5256f93f0d147bb2d0c886399d0cf25145",
+      "sha": "190c8a80ad0bd07a33eab63aa7f0c2f36ce6c623",
       "deprecated": [
         "v1",
         "v2",
@@ -3010,10 +3010,10 @@
     },
     "Songmu/tagpr": {
       "latest": "v1",
-      "latestFull": "v1.22.0",
+      "latestFull": "v1.22.1",
       "description": "automatically creates and updates a pull request for unreleased items, tag them when they are merged",
       "category": "release",
-      "sha": "047aec4b6c0ce166f52958b5a97f5a3d927fd65b",
+      "sha": "73186501bab29a71f1a712b7b2268ee84ba29ed4",
       "inputs": [
         "version",
         "config",
@@ -3209,6 +3209,7 @@
         "cache-directories",
         "cache-on-failure",
         "cache-key",
+        "cache-prefix-key",
         "cache-shared-key",
         "cache-bin",
         "cache-provider",
@@ -3404,10 +3405,10 @@
     },
     "actions/create-github-app-token": {
       "latest": "v3",
-      "latestFull": "v3.4.0",
+      "latestFull": "v3.5.0",
       "description": "GitHub Action for creating a GitHub App Installation Access Token",
       "category": "core",
-      "sha": "f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc",
+      "sha": "acaece7d8da19e4b5d04e168913c70a76932682e",
       "deprecated": [
         "v1"
       ],
@@ -4625,6 +4626,7 @@
         "version",
         "execute_install_scripts",
         "empty_packages_behavior",
+        "unsafe_skip",
         "debug"
       ],
       "migrations": {
@@ -7045,10 +7047,10 @@
     },
     "google-github-actions/auth": {
       "latest": "v3",
-      "latestFull": "v3.0.0",
+      "latestFull": "v3.1.0",
       "description": "A GitHub Action for authenticating to Google Cloud.",
       "category": "cloud-gcp",
-      "sha": "7c6bc770dae815cd3e89ee6cdf493a5fab2cc093",
+      "sha": "9f7340860df7cdfaba9f643d21e26ff0024a5e77",
       "deprecated": [
         "v1"
       ],
@@ -7248,13 +7250,14 @@
       }
     },
     "google-github-actions/upload-cloud-storage": {
-      "latest": "v3",
-      "latestFull": "v3.0.0",
+      "latest": "v4",
+      "latestFull": "v4.0.0",
       "description": "A GitHub Action for uploading files to a Google Cloud Storage (GCS) bucket.",
       "category": "cloud-gcp",
-      "sha": "6397bd7208e18d13ba2619ee21b9873edc94427a",
+      "sha": "7098b6aca19d2b43620ba38a5c29b610ac159702",
       "deprecated": [
-        "v1"
+        "v1",
+        "v2"
       ],
       "inputs": [
         "project_id",
@@ -7274,10 +7277,10 @@
     },
     "googleapis/release-please-action": {
       "latest": "v5",
-      "latestFull": "v5.0.3",
+      "latestFull": "v5.0.4",
       "description": "automated releases based on conventional commits",
       "category": "release",
-      "sha": "551209b7dd10cb61b2fbcdce28aa097d1e689759",
+      "sha": "27f1e904f8f8f51ba798e71484ab92895a74d0dc",
       "deprecated": [
         "v1",
         "v2",
@@ -9354,10 +9357,10 @@
     },
     "s4u/setup-maven-action": {
       "latest": "v1",
-      "latestFull": "v1.22.0",
+      "latestFull": "v1.23.0",
       "description": "Complete environment configuration for Maven builds",
       "category": "build-tools",
-      "sha": "5d4481650d2563723ad6c5e8f009ac8fd746e3e8",
+      "sha": "fe9761bbfce7135fe7120515f2cf1d98b8dc668a",
       "inputs": [
         "checkout-enabled",
         "checkout-fetch-depth",
@@ -9373,6 +9376,7 @@
         "java-distribution",
         "java-jdkFile",
         "cache-enabled",
+        "cache-save",
         "cache-prefix",
         "cache-path",
         "cache-path-add",
@@ -9738,10 +9742,10 @@
     },
     "step-security/harden-runner": {
       "latest": "v2",
-      "latestFull": "v2.24.0",
+      "latestFull": "v2.24.1",
       "description": "Harden-Runner is a CI/CD security agent that works like an EDR for GitHub Actions runners. It monito",
       "category": "security",
-      "sha": "a0aec960f8e7f7f2a0335a089fb53d28a4bedeab",
+      "sha": "2729a7c62761011636927c1fdd6ae297c79cf96c",
       "inputs": [
         "allowed-endpoints",
         "denied-endpoints",
@@ -9933,10 +9937,10 @@
     },
     "taiki-e/install-action": {
       "latest": "v2",
-      "latestFull": "v2.91.3",
+      "latestFull": "v2.91.4",
       "description": "GitHub Action for installing development tools (mainly from GitHub Releases).",
       "category": "build-tools",
-      "sha": "501bf3595e5fdb7b77ce4ef5d2296dfecfe6602c",
+      "sha": "17db32337b3715288dea8304bf85edea507ed2df",
       "inputs": [
         "tool",
         "checksum",
@@ -10266,7 +10270,7 @@
       "latestFull": "v13",
       "description": "Audit URLs using Lighthouse and test performance with Lighthouse CI.",
       "category": "testing",
-      "sha": "f7e634c1119b73c70851271c2182a2be93d762a1",
+      "sha": "f7fbad214a576787230bb9581f4137bc3cbef008",
       "deprecated": [
         "v1",
         "v2",
