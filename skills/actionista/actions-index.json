@@ -1,6 +1,6 @@
 {
   "_metadata": {
-    "generated": "2026-12-19T06:09:56Z",
+    "generated": "2026-12-20T06:10:14Z",
     "generator": "actionista",
     "actionCount": 264,
     "note": "This index is updated daily by .github/workflows/update-index.yml"
@@ -4617,10 +4617,10 @@
     },
     "awalsh128/cache-apt-pkgs-action": {
       "latest": "v2",
-      "latestFull": "v2.0.4",
+      "latestFull": "v2.1.0",
       "description": "Cache APT packages in GitHub Actions",
       "category": "package-managers",
-      "sha": "9b0ebd2696a96af6cadc7d8863f1facc97353a82",
+      "sha": "e2386ded6683564b40299d8b8e2ecd74275cd899",
       "inputs": [
         "packages",
         "version",
@@ -4632,7 +4632,9 @@
       "migrations": {
         "v1→v2": {
           "inputChanges": {
-            "added": [],
+            "added": [
+              "unsafe_skip"
+            ],
             "removed": [
               "refresh",
               "add-repository"
@@ -6023,11 +6025,14 @@
       }
     },
     "cpp-linter/cpp-linter-action": {
-      "latest": "v2",
-      "latestFull": "v2.24.3",
+      "latest": "v3",
+      "latestFull": "v3.0.0",
       "description": "Lint C/C++ pull requests with clang-format and clang-tidy, and post the results as annotations, comm",
       "category": "linting",
-      "sha": "c32c6e4d985df825782c47932a09537e8b3dce34",
+      "sha": "97a1ed58571970511a97a4de9201a5c62cdc63ce",
+      "deprecated": [
+        "v1"
+      ],
       "inputs": [
         "style",
         "extensions",
@@ -6044,10 +6049,12 @@
         "no-lgtm",
         "step-summary",
         "file-annotations",
+        "sarif-file",
         "database",
         "extra-args",
         "tidy-review",
         "format-review",
+        "pr-review",
         "passive-reviews",
         "auto-fix",
         "auto-fix-commit-msg",
@@ -6055,27 +6062,16 @@
         "auto-fix-git-email",
         "jobs",
         "cache-enable",
-        "summary-output-file"
+        "summary-output-file",
+        "strict"
       ],
       "migrations": {
-        "v1→v2": {
+        "v2→v3": {
           "inputChanges": {
             "added": [
-              "ignore-tidy",
-              "ignore-format",
-              "no-lgtm",
-              "step-summary",
-              "extra-args",
-              "tidy-review",
-              "format-review",
-              "passive-reviews",
-              "auto-fix",
-              "auto-fix-commit-msg",
-              "auto-fix-git-user",
-              "auto-fix-git-email",
-              "jobs",
-              "cache-enable",
-              "summary-output-file"
+              "sarif-file",
+              "pr-review",
+              "strict"
             ],
             "removed": []
           }
@@ -7000,11 +6996,11 @@
       ]
     },
     "golangci/golangci-lint-action": {
-      "latest": "v9",
-      "latestFull": "v9.3.0",
+      "latest": "v10",
+      "latestFull": "v10.0.0",
       "description": "Official GitHub Action for golangci-lint from its authors",
       "category": "linting",
-      "sha": "ba0d7d2ec06a0ea1cb5fa41b2e4a3ab91d21278a",
+      "sha": "7ea8a6a1a5d2fe712d3dd4b2c555144a110eb5b6",
       "deprecated": [
         "v1",
         "v2",
@@ -7012,7 +7008,8 @@
         "v4",
         "v5",
         "v6",
-        "v7"
+        "v7",
+        "v8"
       ],
       "inputs": [
         "version",
@@ -7030,20 +7027,7 @@
         "problem-matchers",
         "debug",
         "experimental"
-      ],
-      "migrations": {
-        "v8→v9": {
-          "inputChanges": {
-            "added": [
-              "version-file",
-              "install-only",
-              "debug",
-              "experimental"
-            ],
-            "removed": []
-          }
-        }
-      }
+      ]
     },
     "google-github-actions/auth": {
       "latest": "v3",
@@ -7786,10 +7770,10 @@
     },
     "lukka/get-cmake": {
       "latest": "v4",
-      "latestFull": "v4.5.1",
+      "latestFull": "v4.5.2",
       "description": "Install and Cache latest CMake and Ninja for your workflows on your GitHub",
       "category": "build-tools",
-      "sha": "a1a8216777d3cbbf5602c73b9ddd3e98257ecdc4",
+      "sha": "bfa51c43844b33e09e8759b33b95d6b66f879944",
       "deprecated": [
         "v1",
         "v2"
@@ -9608,10 +9592,10 @@
     },
     "softprops/action-gh-release": {
       "latest": "v3",
-      "latestFull": "v3.0.6",
+      "latestFull": "v3.1.0",
       "description": "📦 :octocat: GitHub Action for creating GitHub Releases",
       "category": "release",
-      "sha": "76df9a0d4636bcedaa4271df5a97749b18adabf5",
+      "sha": "b8fc24e13ab96efed5a0dd7ec0e96411a26065e3",
       "deprecated": [
         "v1"
       ],
@@ -9937,10 +9921,10 @@
     },
     "taiki-e/install-action": {
       "latest": "v2",
-      "latestFull": "v2.91.4",
+      "latestFull": "v2.91.5",
       "description": "GitHub Action for installing development tools (mainly from GitHub Releases).",
       "category": "build-tools",
-      "sha": "17db32337b3715288dea8304bf85edea507ed2df",
+      "sha": "8ec25d6ca4de8cb6c8261af8377a9b9bab4fa112",
       "inputs": [
         "tool",
         "checksum",
