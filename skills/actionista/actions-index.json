@@ -1,6 +1,6 @@
 {
   "_metadata": {
-    "generated": "2026-12-20T06:10:14Z",
+    "generated": "2026-12-21T06:15:10Z",
     "generator": "actionista",
     "actionCount": 264,
     "note": "This index is updated daily by .github/workflows/update-index.yml"
@@ -5088,10 +5088,10 @@
     },
     "azure/login": {
       "latest": "v3",
-      "latestFull": "v3.1.0",
+      "latestFull": "v3.1.1",
       "description": "Connect to Azure",
       "category": "cloud-azure",
-      "sha": "a641126d1b8aa4d1fa005f4f92df94a3a4c4c906",
+      "sha": "dd104cccd42cbd608de2c6d3d0c5822097a29b4e",
       "deprecated": [
         "v1"
       ],
@@ -5486,10 +5486,10 @@
     },
     "cargo-bins/cargo-binstall": {
       "latest": "v1",
-      "latestFull": "v1.30.0",
+      "latestFull": "v1.31.0",
       "description": "Binary installation for rust projects",
       "category": "build-tools",
-      "sha": "61bf47cba4e290bf1ba43faad383b29f44f7e5c6",
+      "sha": "7798e8ee46eeeed4ee36147331e6e758adb40222",
       "inputs": [
         "version",
         "verify-attestation"
@@ -8078,6 +8078,7 @@
         "max_test_cases",
         "skip_annotations",
         "truncate_stack_traces",
+        "annotate_flaky",
         "resolve_ignore_classname",
         "skip_comment_without_tests",
         "pr_id"
