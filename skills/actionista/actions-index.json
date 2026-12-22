@@ -1,6 +1,6 @@
 {
   "_metadata": {
-    "generated": "2026-12-21T06:15:10Z",
+    "generated": "2026-12-22T06:11:27Z",
     "generator": "actionista",
     "actionCount": 264,
     "note": "This index is updated daily by .github/workflows/update-index.yml"
@@ -2915,6 +2915,7 @@
         "sccache",
         "kache",
         "kache-version",
+        "cargo-portable",
         "before-script-linux"
       ]
     },
@@ -3811,7 +3812,8 @@
         "package-manager-cache",
         "cache-dependency-path",
         "mirror",
-        "mirror-token"
+        "mirror-token",
+        "force-mirror"
       ],
       "migrations": {
         "v6→v7": {
@@ -4670,10 +4672,10 @@
     },
     "aws-actions/amazon-ecs-deploy-task-definition": {
       "latest": "v2",
-      "latestFull": "v2.6.4",
+      "latestFull": "v2.6.5",
       "description": "Registers an Amazon ECS task definition and deploys it to an ECS service.",
       "category": "cloud-aws",
-      "sha": "a00d4d57ac0de1a99b39fe469f3d898d38717c2b",
+      "sha": "9063232df05ea8445e5f7a43715a5e9b8a5cfa9f",
       "inputs": [
         "task-definition",
         "desired-count",
@@ -9416,10 +9418,10 @@
     },
     "securego/gosec": {
       "latest": "v2",
-      "latestFull": "v2.30.0",
+      "latestFull": "v2.31.0",
       "description": "Go security checker",
       "category": "security",
-      "sha": "5eb1d104ef85ff2c905c877eb600e8c1dee33a22",
+      "sha": "3e309094c05c469c5b2b2c6c07a8514f24a639f0",
       "inputs": [
         "args"
       ]
@@ -9922,10 +9924,10 @@
     },
     "taiki-e/install-action": {
       "latest": "v2",
-      "latestFull": "v2.91.5",
+      "latestFull": "v2.91.6",
       "description": "GitHub Action for installing development tools (mainly from GitHub Releases).",
       "category": "build-tools",
-      "sha": "8ec25d6ca4de8cb6c8261af8377a9b9bab4fa112",
+      "sha": "cb21635faa06ceaf680d847699fdb2eecaf38b39",
       "inputs": [
         "tool",
         "checksum",
