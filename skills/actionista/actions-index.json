@@ -1,6 +1,6 @@
 {
   "_metadata": {
-    "generated": "2026-12-22T06:11:27Z",
+    "generated": "2026-12-23T06:10:57Z",
     "generator": "actionista",
     "actionCount": 264,
     "note": "This index is updated daily by .github/workflows/update-index.yml"
@@ -4741,10 +4741,10 @@
     },
     "aws-actions/amazon-ecs-render-task-definition": {
       "latest": "v1",
-      "latestFull": "v1.9.1",
+      "latestFull": "v1.9.2",
       "description": "Inserts a container image URI into an Amazon ECS task definition JSON file.",
       "category": "cloud-aws",
-      "sha": "8d79160660ad39c402a16e5fc7cd2a32e8f7d6b7",
+      "sha": "312c0ac6c469114106a46ec75c89d84f232c0ddc",
       "inputs": [
         "task-definition",
         "task-definition-arn",
@@ -6028,10 +6028,10 @@
     },
     "cpp-linter/cpp-linter-action": {
       "latest": "v3",
-      "latestFull": "v3.0.0",
+      "latestFull": "v3.0.1",
       "description": "Lint C/C++ pull requests with clang-format and clang-tidy, and post the results as annotations, comm",
       "category": "linting",
-      "sha": "97a1ed58571970511a97a4de9201a5c62cdc63ce",
+      "sha": "49766817bf1f35e26ebfd7b720b9b3abbc45ece6",
       "deprecated": [
         "v1"
       ],
@@ -6595,10 +6595,10 @@
     },
     "dorny/test-reporter": {
       "latest": "v3",
-      "latestFull": "v3.3.1",
+      "latestFull": "v3.3.3",
       "description": "Displays test results from popular testing frameworks directly in GitHub",
       "category": "testing",
-      "sha": "cfe4f467e06cc05e761e95598cef167f4cdde525",
+      "sha": "14de1c42f731ff496d1e7aab59552145f4d84f13",
       "deprecated": [
         "v1"
       ],
@@ -6715,10 +6715,10 @@
     },
     "expo/expo-github-action": {
       "latest": "v9",
-      "latestFull": "9.0.2",
+      "latestFull": "9.0.3",
       "description": "Expo GitHub Action makes it easy to automate EAS builds or updates",
       "category": "mobile",
-      "sha": "5273c2136bd09c2a341fe3340d3e767ce5a13015",
+      "sha": "fff17c9d151baaa36bea7a3c408ba2345fd38b7e",
       "deprecated": [
         "v1",
         "v2",
@@ -9924,10 +9924,10 @@
     },
     "taiki-e/install-action": {
       "latest": "v2",
-      "latestFull": "v2.91.6",
+      "latestFull": "v2.91.7",
       "description": "GitHub Action for installing development tools (mainly from GitHub Releases).",
       "category": "build-tools",
-      "sha": "cb21635faa06ceaf680d847699fdb2eecaf38b39",
+      "sha": "4fead11d320dd82fe0017341561c0da863a5896b",
       "inputs": [
         "tool",
         "checksum",
@@ -10288,10 +10288,10 @@
     },
     "trufflesecurity/trufflehog": {
       "latest": "v3",
-      "latestFull": "v3.100.2",
+      "latestFull": "v3.101.0",
       "description": "Find, verify, and analyze leaked credentials",
       "category": "security",
-      "sha": "1b6c76a75e7c73c7b84fab503cc15fe4d3b1a821",
+      "sha": "3dc82c45120c916f3c5bbc5d56f4a75bbb70cb47",
       "deprecated": [
         "v1"
       ],
