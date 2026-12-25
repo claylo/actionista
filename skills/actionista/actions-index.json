@@ -1,6 +1,6 @@
 {
   "_metadata": {
-    "generated": "2026-12-24T06:11:02Z",
+    "generated": "2026-12-25T06:11:13Z",
     "generator": "actionista",
     "actionCount": 264,
     "note": "This index is updated daily by .github/workflows/update-index.yml"
@@ -5206,10 +5206,10 @@
     },
     "bencherdev/bencher": {
       "latest": "v0",
-      "latestFull": "v0.6.21",
+      "latestFull": "v0.6.22",
       "description": "🐰 Bencher - Continuous Benchmarking",
       "category": "testing",
-      "sha": "c6b42f11edb51a77f1df038b1b5a9f0108a03d2b",
+      "sha": "b17f70b15606e3ff45fc2b7b6b31cb7aa92289c5",
       "inputs": [
         "version"
       ]
@@ -9596,10 +9596,10 @@
     },
     "softprops/action-gh-release": {
       "latest": "v3",
-      "latestFull": "v3.1.0",
+      "latestFull": "v3.1.1",
       "description": "📦 :octocat: GitHub Action for creating GitHub Releases",
       "category": "release",
-      "sha": "b8fc24e13ab96efed5a0dd7ec0e96411a26065e3",
+      "sha": "4b16ca36ffa01f3b44351ceb81325d21f48602d5",
       "deprecated": [
         "v1"
       ],
@@ -9615,6 +9615,7 @@
         "working_directory",
         "overwrite_files",
         "fail_on_unmatched_files",
+        "fail_on_published_release",
         "repository",
         "token",
         "target_commitish",
@@ -9623,7 +9624,17 @@
         "previous_tag",
         "append_body",
         "make_latest"
-      ]
+      ],
+      "migrations": {
+        "v2→v3": {
+          "inputChanges": {
+            "added": [
+              "fail_on_published_release"
+            ],
+            "removed": []
+          }
+        }
+      }
     },
     "softprops/turnstyle": {
       "latest": "v3",
@@ -9925,10 +9936,10 @@
     },
     "taiki-e/install-action": {
       "latest": "v2",
-      "latestFull": "v2.91.7",
+      "latestFull": "v2.91.8",
       "description": "GitHub Action for installing development tools (mainly from GitHub Releases).",
       "category": "build-tools",
-      "sha": "4fead11d320dd82fe0017341561c0da863a5896b",
+      "sha": "f3a5dec8ce3745cc672898b7480dc5425573cb87",
       "inputs": [
         "tool",
         "checksum",
