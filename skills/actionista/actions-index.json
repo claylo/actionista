@@ -1,6 +1,6 @@
 {
   "_metadata": {
-    "generated": "2026-12-25T06:11:13Z",
+    "generated": "2026-12-26T06:10:14Z",
     "generator": "actionista",
     "actionCount": 264,
     "note": "This index is updated daily by .github/workflows/update-index.yml"
@@ -5206,10 +5206,10 @@
     },
     "bencherdev/bencher": {
       "latest": "v0",
-      "latestFull": "v0.6.22",
+      "latestFull": "v0.6.23",
       "description": "🐰 Bencher - Continuous Benchmarking",
       "category": "testing",
-      "sha": "b17f70b15606e3ff45fc2b7b6b31cb7aa92289c5",
+      "sha": "29bf46f2b1786d92f560a12efd297b091798fae5",
       "inputs": [
         "version"
       ]
@@ -9312,10 +9312,10 @@
     },
     "ruby/setup-ruby": {
       "latest": "v1",
-      "latestFull": "v1.349.0",
+      "latestFull": "v1.351.0",
       "description": "An action to download a prebuilt Ruby and add it to the PATH in 5 seconds",
       "category": "setup-languages",
-      "sha": "d04e0ade5751d863a3a446549819cebffb0a6973",
+      "sha": "c04864c8440636611d91260c6d4f607989d5d39e",
       "inputs": [
         "ruby-version",
         "rubygems",
@@ -9936,10 +9936,10 @@
     },
     "taiki-e/install-action": {
       "latest": "v2",
-      "latestFull": "v2.91.8",
+      "latestFull": "v2.91.9",
       "description": "GitHub Action for installing development tools (mainly from GitHub Releases).",
       "category": "build-tools",
-      "sha": "f3a5dec8ce3745cc672898b7480dc5425573cb87",
+      "sha": "22bcfa50df7492e061fabef284e558f934ac863e",
       "inputs": [
         "tool",
         "checksum",
