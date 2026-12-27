@@ -1,6 +1,6 @@
 {
   "_metadata": {
-    "generated": "2026-12-26T06:10:14Z",
+    "generated": "2026-12-27T06:10:16Z",
     "generator": "actionista",
     "actionCount": 264,
     "note": "This index is updated daily by .github/workflows/update-index.yml"
@@ -6028,10 +6028,10 @@
     },
     "cpp-linter/cpp-linter-action": {
       "latest": "v3",
-      "latestFull": "v3.0.2",
+      "latestFull": "v3.0.3",
       "description": "Lint C/C++ pull requests with clang-format and clang-tidy, and post the results as annotations, comm",
       "category": "linting",
-      "sha": "943f6047e22ce99ef0980a048f0f43cfc4236f7a",
+      "sha": "e30fdd8e3c03f4b769ff1a88e5aae7292404e9e0",
       "deprecated": [
         "v1"
       ],
@@ -9134,10 +9134,10 @@
     },
     "release-plz/action": {
       "latest": "v0",
-      "latestFull": "v0.5.149",
+      "latestFull": "v0.5.150",
       "description": "GitHub action for https://github.com/release-plz/release-plz",
       "category": "release",
-      "sha": "9e6a522cd311cdbedafbbb111a9aa82d2f97f90b",
+      "sha": "657f8e1af14ddd2a742c9aa156dcf4074329f273",
       "inputs": [
         "command",
         "registry",
@@ -9312,10 +9312,10 @@
     },
     "ruby/setup-ruby": {
       "latest": "v1",
-      "latestFull": "v1.351.0",
+      "latestFull": "v1.353.0",
       "description": "An action to download a prebuilt Ruby and add it to the PATH in 5 seconds",
       "category": "setup-languages",
-      "sha": "c04864c8440636611d91260c6d4f607989d5d39e",
+      "sha": "34b365e1e32b15356c6b9ac5c747c8bcfc9ffd5b",
       "inputs": [
         "ruby-version",
         "rubygems",
@@ -9366,6 +9366,8 @@
         "cache-enabled",
         "cache-save",
         "cache-prefix",
+        "cache-shared-key",
+        "cache-restore-keys",
         "cache-path",
         "cache-path-add",
         "maven-version",
@@ -9936,10 +9938,10 @@
     },
     "taiki-e/install-action": {
       "latest": "v2",
-      "latestFull": "v2.91.9",
+      "latestFull": "v2.91.10",
       "description": "GitHub Action for installing development tools (mainly from GitHub Releases).",
       "category": "build-tools",
-      "sha": "22bcfa50df7492e061fabef284e558f934ac863e",
+      "sha": "fa9a24974447b01f323a039fb99616ba813a2037",
       "inputs": [
         "tool",
         "checksum",
@@ -9959,10 +9961,10 @@
     },
     "taiki-e/upload-rust-binary-action": {
       "latest": "v1",
-      "latestFull": "v1.30.2",
+      "latestFull": "v1.31.0",
       "description": "GitHub Action for building and uploading Rust binary to GitHub Releases.",
       "category": "release",
-      "sha": "f0d45ae91ee7b8ee928de7a9d04d893a08bcbec6",
+      "sha": "9c415d4c67bf4e6c1b9887d871740f1a1414200d",
       "inputs": [
         "bin",
         "archive",
