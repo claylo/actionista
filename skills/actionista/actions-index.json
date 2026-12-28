@@ -1,6 +1,6 @@
 {
   "_metadata": {
-    "generated": "2026-12-27T06:10:16Z",
+    "generated": "2026-12-28T06:15:26Z",
     "generator": "actionista",
     "actionCount": 264,
     "note": "This index is updated daily by .github/workflows/update-index.yml"
@@ -4059,10 +4059,10 @@
     },
     "amannn/action-semantic-pull-request": {
       "latest": "v6",
-      "latestFull": "v6.1.4",
+      "latestFull": "v6.1.5",
       "description": "A GitHub Action that ensures that your PR title matches the Conventional Commits spec",
       "category": "linting",
-      "sha": "66e72920af32222769c386d81f89656ebcb6d6d5",
+      "sha": "b0fd9c20aede61f407aa35cbbc880859a51ceac5",
       "deprecated": [
         "v1",
         "v2",
@@ -5206,10 +5206,10 @@
     },
     "bencherdev/bencher": {
       "latest": "v0",
-      "latestFull": "v0.6.23",
+      "latestFull": "v0.6.24",
       "description": "🐰 Bencher - Continuous Benchmarking",
       "category": "testing",
-      "sha": "29bf46f2b1786d92f560a12efd297b091798fae5",
+      "sha": "b3564a105cc070289444e43ff89d9f2350bdcfa8",
       "inputs": [
         "version"
       ]
@@ -9345,10 +9345,10 @@
     },
     "s4u/setup-maven-action": {
       "latest": "v1",
-      "latestFull": "v1.23.0",
+      "latestFull": "v1.24.0",
       "description": "Complete environment configuration for Maven builds",
       "category": "build-tools",
-      "sha": "fe9761bbfce7135fe7120515f2cf1d98b8dc668a",
+      "sha": "29e36362a78c7b97abb9aa8ee8f0d04a00c3d931",
       "inputs": [
         "checkout-enabled",
         "checkout-fetch-depth",
@@ -9938,10 +9938,10 @@
     },
     "taiki-e/install-action": {
       "latest": "v2",
-      "latestFull": "v2.91.10",
+      "latestFull": "v2.91.11",
       "description": "GitHub Action for installing development tools (mainly from GitHub Releases).",
       "category": "build-tools",
-      "sha": "fa9a24974447b01f323a039fb99616ba813a2037",
+      "sha": "b36b4e6350e00acc48a8ae693c5e5a637a0b4786",
       "inputs": [
         "tool",
         "checksum",
