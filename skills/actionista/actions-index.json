@@ -1,6 +1,6 @@
 {
   "_metadata": {
-    "generated": "2026-12-28T06:15:26Z",
+    "generated": "2026-12-29T06:11:21Z",
     "generator": "actionista",
     "actionCount": 264,
     "note": "This index is updated daily by .github/workflows/update-index.yml"
@@ -6110,10 +6110,10 @@
     },
     "cypress-io/github-action": {
       "latest": "v7",
-      "latestFull": "v7.4.11",
+      "latestFull": "v7.4.12",
       "description": "GitHub Action for running Cypress end-to-end & component tests",
       "category": "testing",
-      "sha": "0e7f4b3b230a150d0d6fc4ab044a593e2c497601",
+      "sha": "ff1bfba8c015f37c569bbd298653c288a1914cb6",
       "deprecated": [
         "v1",
         "v2",
@@ -9101,10 +9101,10 @@
     },
     "release-drafter/release-drafter": {
       "latest": "v8",
-      "latestFull": "v8.0.0",
+      "latestFull": "v8.1.0",
       "description": "Drafts your next release notes as pull requests are merged into master. ",
       "category": "release",
-      "sha": "219950ee989b0cc9e6515de35a006bb6686309b7",
+      "sha": "a8c0645c9a394340fc4c35b945a4c5d227fd82da",
       "deprecated": [
         "v1",
         "v2",
@@ -9122,6 +9122,7 @@
         "from",
         "publish",
         "latest",
+        "discussion-category-name",
         "prerelease",
         "prerelease-identifier",
         "include-pre-releases",
@@ -9129,8 +9130,22 @@
         "header",
         "footer",
         "dry-run",
-        "filter-by-range"
-      ]
+        "filter-by-range",
+        "files",
+        "if-no-files-found"
+      ],
+      "migrations": {
+        "v7→v8": {
+          "inputChanges": {
+            "added": [
+              "discussion-category-name",
+              "files",
+              "if-no-files-found"
+            ],
+            "removed": []
+          }
+        }
+      }
     },
     "release-plz/action": {
       "latest": "v0",
@@ -9938,10 +9953,10 @@
     },
     "taiki-e/install-action": {
       "latest": "v2",
-      "latestFull": "v2.91.11",
+      "latestFull": "v2.91.12",
       "description": "GitHub Action for installing development tools (mainly from GitHub Releases).",
       "category": "build-tools",
-      "sha": "b36b4e6350e00acc48a8ae693c5e5a637a0b4786",
+      "sha": "72c3ce8c13229c05980c8b8d810f42bc12148908",
       "inputs": [
         "tool",
         "checksum",
