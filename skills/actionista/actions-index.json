@@ -1,6 +1,6 @@
 {
   "_metadata": {
-    "generated": "2026-12-29T06:11:21Z",
+    "generated": "2026-12-30T06:11:03Z",
     "generator": "actionista",
     "actionCount": 264,
     "note": "This index is updated daily by .github/workflows/update-index.yml"
@@ -5229,6 +5229,7 @@
         "benchmark-data-dir-path",
         "github-token",
         "ref",
+        "benchmark-commit",
         "auto-push",
         "skip-fetch-gh-pages",
         "comment-always",
@@ -5241,6 +5242,7 @@
         "alert-comment-cc-users",
         "external-data-json-path",
         "max-items-in-chart",
+        "tool-options",
         "go-force-package-suffix"
       ]
     },
@@ -6028,10 +6030,10 @@
     },
     "cpp-linter/cpp-linter-action": {
       "latest": "v3",
-      "latestFull": "v3.0.3",
+      "latestFull": "v3.1.0",
       "description": "Lint C/C++ pull requests with clang-format and clang-tidy, and post the results as annotations, comm",
       "category": "linting",
-      "sha": "e30fdd8e3c03f4b769ff1a88e5aae7292404e9e0",
+      "sha": "46d05ea6b68daa020681bdfb943f96968bc447c1",
       "deprecated": [
         "v1"
       ],
@@ -8614,10 +8616,10 @@
     },
     "peter-evans/create-or-update-comment": {
       "latest": "v5",
-      "latestFull": "v5.0.0",
+      "latestFull": "v5.0.2",
       "description": "A GitHub action to create or update an issue or pull request comment",
       "category": "notifications",
-      "sha": "e8674b075228eee787fea43ef493e45ece1004c9",
+      "sha": "e9ce7558a3004160b6faead2e02f5b034f67f4ce",
       "deprecated": [
         "v1",
         "v2",
@@ -8639,10 +8641,10 @@
     },
     "peter-evans/create-pull-request": {
       "latest": "v8",
-      "latestFull": "v8.1.4",
+      "latestFull": "v8.1.5",
       "description": "A GitHub action to create a pull request for changes to your repository in the actions workspace",
       "category": "git-operations",
-      "sha": "197560e40247a4a511e4a792e6dbcfbcabd37b03",
+      "sha": "e5b5aa8e18f676760a46ca8f5678522165749f77",
       "deprecated": [
         "v1",
         "v2",
@@ -9953,10 +9955,10 @@
     },
     "taiki-e/install-action": {
       "latest": "v2",
-      "latestFull": "v2.91.12",
+      "latestFull": "v2.91.13",
       "description": "GitHub Action for installing development tools (mainly from GitHub Releases).",
       "category": "build-tools",
-      "sha": "72c3ce8c13229c05980c8b8d810f42bc12148908",
+      "sha": "fe39cc19c8f6b1bc171c48a13a5da942d7cdecbd",
       "inputs": [
         "tool",
         "checksum",
