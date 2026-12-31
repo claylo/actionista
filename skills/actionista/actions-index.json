@@ -1,6 +1,6 @@
 {
   "_metadata": {
-    "generated": "2026-12-30T06:11:03Z",
+    "generated": "2026-12-31T06:11:26Z",
     "generator": "actionista",
     "actionCount": 264,
     "note": "This index is updated daily by .github/workflows/update-index.yml"
@@ -4765,10 +4765,10 @@
     },
     "aws-actions/aws-cloudformation-github-deploy": {
       "latest": "v2",
-      "latestFull": "v2.5.0",
+      "latestFull": "v2.5.1",
       "description": "Deploys AWS CloudFormation Stacks",
       "category": "cloud-aws",
-      "sha": "1d685da2b68ca2573123a1dbdf23755b7d6fc9a4",
+      "sha": "9e73bd1fa0b5a22d185534aac5f416596a461e81",
       "inputs": [
         "mode",
         "name",
@@ -7706,10 +7706,10 @@
     },
     "kentaro-m/auto-assign-action": {
       "latest": "v2",
-      "latestFull": "v2.0.2",
+      "latestFull": "v2.0.4",
       "description": "An action which adds reviewers to the pull request when the pull request is opened.",
       "category": "git-operations",
-      "sha": "0a2c53d3721e4c5cfcce6afd4014aecc337979f6",
+      "sha": "eef500d62116b923aa923a578719182044a71bd2",
       "inputs": [
         "repo-token",
         "configuration-path"
