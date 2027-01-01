@@ -1,6 +1,6 @@
 {
   "_metadata": {
-    "generated": "2026-12-31T06:11:26Z",
+    "generated": "2027-01-01T06:11:45Z",
     "generator": "actionista",
     "actionCount": 264,
     "note": "This index is updated daily by .github/workflows/update-index.yml"
@@ -4619,10 +4619,10 @@
     },
     "awalsh128/cache-apt-pkgs-action": {
       "latest": "v2",
-      "latestFull": "v2.1.0",
+      "latestFull": "v2.1.1",
       "description": "Cache APT packages in GitHub Actions",
       "category": "package-managers",
-      "sha": "e2386ded6683564b40299d8b8e2ecd74275cd899",
+      "sha": "c94039ec936d18cf227a4c6ed35305ea979dd87d",
       "inputs": [
         "packages",
         "version",
@@ -9955,10 +9955,10 @@
     },
     "taiki-e/install-action": {
       "latest": "v2",
-      "latestFull": "v2.91.13",
+      "latestFull": "v2.91.15",
       "description": "GitHub Action for installing development tools (mainly from GitHub Releases).",
       "category": "build-tools",
-      "sha": "fe39cc19c8f6b1bc171c48a13a5da942d7cdecbd",
+      "sha": "3e258e9f8bebcb4a8b78db183a4c155b8469827b",
       "inputs": [
         "tool",
         "checksum",
