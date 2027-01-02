@@ -1,6 +1,6 @@
 {
   "_metadata": {
-    "generated": "2027-01-01T06:11:45Z",
+    "generated": "2027-01-02T06:09:58Z",
     "generator": "actionista",
     "actionCount": 264,
     "note": "This index is updated daily by .github/workflows/update-index.yml"
@@ -2598,10 +2598,10 @@
     },
     "LinuxSuRen/api-testing": {
       "latest": "v0",
-      "latestFull": "v0.0.21",
+      "latestFull": "v0.0.24",
       "description": "Open source API testing tool. 开源接口调试、测试工具。Mock Server",
       "category": "testing",
-      "sha": "3a5b8d9df70f70e885199db1359f33184fec244d",
+      "sha": "a883e71793e2b48ba6af6b7d0fc86c631f774be5",
       "inputs": [
         "pattern",
         "kustomization",
@@ -5206,10 +5206,10 @@
     },
     "bencherdev/bencher": {
       "latest": "v0",
-      "latestFull": "v0.6.24",
+      "latestFull": "v0.6.25",
       "description": "🐰 Bencher - Continuous Benchmarking",
       "category": "testing",
-      "sha": "b3564a105cc070289444e43ff89d9f2350bdcfa8",
+      "sha": "749d83865803118c734acdf85e7c3d0aa8505162",
       "inputs": [
         "version"
       ]
@@ -8084,6 +8084,7 @@
         "skip_annotations",
         "truncate_stack_traces",
         "annotate_flaky",
+        "time_decimal_separator",
         "resolve_ignore_classname",
         "skip_comment_without_tests",
         "pr_id"
@@ -8447,7 +8448,7 @@
     "oxsecurity/megalinter": {
       "latest": "v10",
       "latestFull": "v10.2.0",
-      "description": "🦙 MegaLinter analyzes 50 languages, 22 formats, 21 tooling formats, excessive copy-pastes, spelling ",
+      "description": "🦙 Lint your whole repository in one command: 66 languages, 22 formats, security, spelling and copy-p",
       "category": "linting",
       "sha": "f2fe8c1cba37091848df3e524066c8c23ef353ed",
       "deprecated": [
@@ -8641,10 +8642,10 @@
     },
     "peter-evans/create-pull-request": {
       "latest": "v8",
-      "latestFull": "v8.1.5",
+      "latestFull": "v8.1.6",
       "description": "A GitHub action to create a pull request for changes to your repository in the actions workspace",
       "category": "git-operations",
-      "sha": "e5b5aa8e18f676760a46ca8f5678522165749f77",
+      "sha": "9f65713476493cc4f5e5936bffc153e912e103d6",
       "deprecated": [
         "v1",
         "v2",
@@ -9301,10 +9302,10 @@
     },
     "reviewdog/action-shellcheck": {
       "latest": "v1",
-      "latestFull": "v1.36.0",
+      "latestFull": "v1.36.1",
       "description": "Run shellcheck with reviewdog",
       "category": "linting",
-      "sha": "39385a63cdff3dd57980aa2de7b02d88b9c5a2c8",
+      "sha": "1ebbeafedeb98309172404f0ee94807c2ccb17dc",
       "inputs": [
         "github_token",
         "level",
@@ -9401,10 +9402,10 @@
     },
     "sarisia/actions-status-discord": {
       "latest": "v1",
-      "latestFull": "v1.17.1",
+      "latestFull": "v1.17.2",
       "description": "Post GitHub Actions status to Discord as an beautiful embed, now with Slack support✨",
       "category": "notifications",
-      "sha": "6503b7955d5dbd166d3800b17ebdb5e0cb965443",
+      "sha": "da3c53c4484cdaacd5faae5a4825243796691e2b",
       "inputs": [
         "webhook",
         "status",
@@ -9955,10 +9956,10 @@
     },
     "taiki-e/install-action": {
       "latest": "v2",
-      "latestFull": "v2.91.15",
+      "latestFull": "v2.91.16",
       "description": "GitHub Action for installing development tools (mainly from GitHub Releases).",
       "category": "build-tools",
-      "sha": "3e258e9f8bebcb4a8b78db183a4c155b8469827b",
+      "sha": "81b89d44df846439960c6ad4e5581e1a72ab5ba7",
       "inputs": [
         "tool",
         "checksum",
